@@ -1,0 +1,11 @@
+name: af-mica
+display_name: AF-MICA
+contributions:
+  commands:
+    - id: af-mica.correction_widget
+      python_name: af_mica._widget:full_plugin_widget 
+      title: Open AF MICA
+  
+  widgets:
+    - command: af-mica.correction_widget
+      display_name: AF MICA
